@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.shape.Ellipse?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0"
+            prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1">
+    <children>
+        <MenuBar layoutY="2.0" prefHeight="25.0" prefWidth="600.0">
+            <menus>
+                <Menu mnemonicParsing="false" text="File">
+                    <items>
+                        <MenuItem mnemonicParsing="false" text="Close"/>
+                    </items>
+                </Menu>
+                <Menu mnemonicParsing="false" text="Edit">
+                    <items>
+                        <MenuItem mnemonicParsing="false" text="Delete"/>
+                    </items>
+                </Menu>
+                <Menu mnemonicParsing="false" text="Theme">
+                    <items>
+                        <MenuItem mnemonicParsing="false" text="Action 1"/>
+                    </items>
+                </Menu>
+                <Menu mnemonicParsing="false" text="Help">
+                    <items>
+                        <MenuItem mnemonicParsing="false" text="About"/>
+                    </items>
+                </Menu>
+            </menus>
+        </MenuBar>
+        <Pane fx:id="rightPane" layoutX="419.0" layoutY="27.0" prefHeight="373.0" prefWidth="181.0">
+            <children>
+                <TextField layoutX="11.0" layoutY="3.0" prefHeight="15.0" prefWidth="164.0" promptText="First Name"/>
+                <TextField layoutX="11.0" layoutY="31.0" prefHeight="15.0" prefWidth="164.0" promptText="Last Name"/>
+                <TextField layoutX="11.0" layoutY="59.0" prefHeight="15.0" prefWidth="164.0" promptText="Department"/>
+                <TextField layoutX="11.0" layoutY="87.0" prefHeight="15.0" prefWidth="164.0" promptText="Major"/>
+                <TextField layoutX="11.0" layoutY="115.0" prefHeight="15.0" prefWidth="164.0" promptText="Email"/>
+                <TextField layoutX="11.0" layoutY="143.0" prefHeight="15.0" prefWidth="164.0" promptText="imageURL"/>
+                <Button layoutX="12.0" layoutY="178.0" mnemonicParsing="false" prefHeight="36.0" prefWidth="164.0"
+                        text="Clear"/>
+                <Button layoutX="12.0" layoutY="220.0" mnemonicParsing="false" prefHeight="36.0" prefWidth="164.0"
+                        text="Add"/>
+                <Button layoutX="12.0" layoutY="262.0" mnemonicParsing="false" prefHeight="36.0" prefWidth="164.0"
+                        text="Delete"/>
+                <Button layoutX="12.0" layoutY="304.0" mnemonicParsing="false" prefHeight="36.0" prefWidth="164.0"
+                        text="Edit"/>
+            </children>
+        </Pane>
+        <TableView layoutX="78.0" layoutY="27.0" prefHeight="373.0" prefWidth="341.0">
+            <columns>
+                <TableColumn prefWidth="23.0" text="ID"/>
+                <TableColumn  prefWidth="70.0" text="First Name"/>
+                <TableColumn prefWidth="70.0" text="Last Name"/>
+                <TableColumn prefWidth="74.0" text="Department"/>
+                <TableColumn minWidth="0.0" prefWidth="49.0" text="Major"/>
+                <TableColumn prefWidth="68.0" text="Email"/>
+            </columns>
+        </TableView>
+        <Pane fx:id="bottomPane" layoutY="374.0" prefHeight="25.0" prefWidth="600.0"/>
+        <Circle fill="WHITE" layoutX="39.0" layoutY="69.0" radius="25.0" stroke="BLACK" strokeType="INSIDE"/>
+        <Circle layoutX="39.0" layoutY="62.0" radius="7.0" stroke="BLACK" strokeType="INSIDE"/>
+        <Ellipse layoutX="39.0" layoutY="82.0" radiusX="7.0" radiusY="13.0" stroke="BLACK" strokeType="INSIDE"/>
+    </children>
+</AnchorPane>

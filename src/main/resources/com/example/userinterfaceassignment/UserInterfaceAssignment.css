@@ -1,0 +1,23 @@
+AnchorPane {
+    -fx-background-color: #b87f31;
+}
+
+MenuBar {
+    -fx-background-color: #994800;
+}
+
+#bottomPane {
+    -fx-background-color: #a3a3a3;
+}
+#rightPane {
+    -fx-background-color: #6ce300;
+}
+
+Button {
+    -fx-background-color: #b87f31;
+    -fx-background-radius: 8px;
+}
+
+TableColumn {
+    -fx-background-color: #a3a3a3;
+}
